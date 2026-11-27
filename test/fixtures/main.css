@@ -1,0 +1,7 @@
+.hero { background: linear-gradient(90deg, #ff3366, #ffcc00); }
+.card { border: 1px solid #e5e5e5; color: #1428c8; }
+.link { color: #1428c8; }
+.link:hover { color: rgba(20, 40, 200, 0.8); }
+.badge { background: #ffcc00; }
+@font-face { font-family: "RocketIcons"; src: url(/icons.woff2); }
+code { font-family: var(--font-mono, "JetBrains Mono", monospace) !important; }

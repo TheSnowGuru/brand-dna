@@ -1,0 +1,54 @@
+{
+  "name": "brand-dna",
+  "version": "1.0.0",
+  "description": "Extract a brand's DNA — name, logo, colors, fonts, tone and social links — from any website. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "brand-dna": "bin/brand-dna.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "brand",
+    "branding",
+    "brand-identity",
+    "brand-kit",
+    "colors",
+    "palette",
+    "fonts",
+    "typography",
+    "logo",
+    "favicon",
+    "tone-of-voice",
+    "scraper",
+    "website",
+    "marketing",
+    "cli",
+    "boomshak"
+  ],
+  "author": "Shay Ronen (https://boomshak.com)",
+  "license": "MIT",
+  "homepage": "https://boomshak.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheSnowGuru/brand-dna.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TheSnowGuru/brand-dna/issues"
+  }
+}
